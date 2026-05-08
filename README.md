@@ -21,6 +21,8 @@ A aplicação foi estruturada em camadas para seguir boas práticas utilizadas e
 
 # 📂 Estrutura do Projeto
 
+Esta dentro da src dentro da main dentro do java/com/example ao entrar nesta pasta tem os itens abaixo
+
 ## 📁 `configuration`
 
 Camada responsável pelas configurações da aplicação.
